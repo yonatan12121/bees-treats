@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>bees treats - Home &amp; Menu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4d125",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#12100a",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+        .chalkboard-item:hover {
+            background-color: rgba(244, 209, 37, 0.05);
+        }
+        html {
+  scroll-behavior: smooth;
+}
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-white font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 bg-background-light dark:bg-background-dark px-10 py-4 sticky top-0 z-50">
+<div class="flex items-center gap-12">
+<div class="flex items-center gap-3 text-primary">
+<div class="size-6">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-white text-xl font-black leading-tight tracking-[-0.015em] uppercase">bees treats</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+  <a href="#home" class="text-white/70 hover:text-primary text-sm font-medium transition-colors">Home</a>
+  <a href="#menu" class="text-white/70 hover:text-primary text-sm font-medium transition-colors">Menu</a>
+  <a href="#specialties" class="text-white/70 hover:text-primary text-sm font-medium transition-colors">Specialties</a>
+  <a href="#about" class="text-white/70 hover:text-primary text-sm font-medium transition-colors">About</a>
+</nav>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center bg-white/5 rounded-full px-4 py-2 border border-white/10">
+<span class="material-symbols-outlined text-primary text-lg mr-2">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm text-white placeholder:text-white/40 w-40" placeholder="Search pastries..."/>
+</div>
+<button
+  onclick="openComingSoon()"
+  class="flex min-w-[120px] cursor-pointer items-center justify-center rounded-full h-10 px-6 bg-primary text-background-dark text-sm font-bold tracking-[0.05em] uppercase hover:bg-white transition-all">
+  Order Now
+</button>
+</div>
+</header>
+<main class="flex-1 max-w-[1200px] mx-auto w-full px-6 py-12">
+<section id="home" class="mb-20">
+<div class="@container">
+<div class="flex flex-col lg:flex-row gap-12 items-center">
+<div class="flex-1 text-center lg:text-left">
+<h1 class="text-white text-5xl md:text-7xl font-black leading-[1.1] tracking-tighter mb-6">
+                            Exquisite Pastries, <span class="text-primary italic">Crafted with Heart</span>
+</h1>
+<p class="text-white/60 text-lg md:text-xl font-light leading-relaxed max-w-xl mb-10">
+                            A modern take on traditional baking. We blend premium local ingredients with artisanal mastery to create the finest puffs and cakes.
+                        </p>
+<div class="flex flex-wrap gap-4 justify-center lg:justify-start">
+<button class="h-14 px-8 bg-primary text-background-dark rounded-xl font-bold uppercase tracking-widest text-sm hover:scale-105 transition-transform">Explore Menu</button>
+<button class="h-14 px-8 border border-white/20 text-white rounded-xl font-bold uppercase tracking-widest text-sm hover:bg-white/10 transition-colors">Our Story</button>
+</div>
+</div>
+<div class="flex-1 w-full aspect-square rounded-3xl overflow-hidden shadow-2xl shadow-primary/10 border border-white/10">
+<div class="w-full h-full bg-cover bg-center" data-alt="Close up of a golden honey glazed pastry" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAi_U1Hxr66g6rMOpTtkjAh97XVLVRY5BNjvwjrKj8nPlew4joRVXggO1jn4XnnqdNO02i58ES2hGi2CV-sd_eQQTE294nWwXyeLv067S-jkTXpX5Icwv_76qTVPawuq-BxPqLc2tez-KR-uS3fxbD-T08BeoMvWiWoqY_4sAgorUQVBC0zrgJE4uCHRlVtoV9tp0XZvE_vjbJPUYE2YfMMH03swvp_44ReUnhgFO5iYdye0ypyWPPle6h-lTk_YWvL2czFtAGUomTC");'></div>
+</div>
+</div>
+</div>
+</section>
+<section id="specialties" class="mb-24">
+<div class="flex items-end justify-between mb-10 px-4">
+<div>
+<span class="text-primary font-bold tracking-[0.2em] uppercase text-xs mb-2 block">Our Pride</span>
+<h2 class="text-white text-3xl md:text-4xl font-bold">Chef's Specialties</h2>
+</div>
+<div class="h-[1px] flex-1 mx-8 bg-white/10 hidden md:block"></div>
+<a class="text-white/60 hover:text-primary text-sm font-medium underline underline-offset-8 transition-colors" href="#">View All Specialties</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="relative group overflow-hidden rounded-3xl h-[400px]">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Signature Cream Puffs with vanilla dusting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDs94mlTD50D4_aLCRE_9fmOaZgWigux3h0-mWdcWdMVCYrjGsPXnUIwsdK7QkL2_-V2jov9qmvnP6Ko2xX937oPC1NazT-qzz5FQjcs4BweVmoh4AFxdAgdd1c6vt0K55zHZTFfvA_sAI9W2KfunBmPSdNGRZAdUceph89K_3UDmv9Tkhhs3bzSO6CA8K0Sf3FGHhFacWNlrAPGfNlijUIxa4Cu11ZIHtyjrUCBW84fx6UUxuqxcnYEi-Fp2lPZxnPB5seRc0qZXc-"/>
+<div class="absolute bottom-0 left-0 p-10 z-20">
+<h3 class="text-white text-2xl font-bold mb-2">Signature Cream Puffs</h3>
+<p class="text-white/70 text-sm max-w-xs mb-6">Crispy craquelin shells filled with Madagascan vanilla bean creme patissiere.</p>
+<button class="text-primary text-xs font-black uppercase tracking-widest border-b-2 border-primary pb-1">Discover Flavors</button>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-3xl h-[400px]">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10"></div>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Soft artisan honey loaf cake" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe3nr3nvdA8h7mpcSyewY4yqPzKz5MN8c2eKUkvDcePCxCZ5ZisU3ugWh5EcOQToCuiL6C96dCSuQtrvflY7_7f5I6wa5ftPbX2H0WST3teAAICFzNmo13padVmgfTG7_cNgYiK4om6q8E01CeVBIIQ5s_XDWSfG-T07U1jBmQwrwirGhLZAxu7qyH2RW08Uyqp0S1GrtrWkXIs66lWYyU-6dCCe42yT2DWohmjIrlTQcox_P-EXACcKuHeqZD5OgM5si_CDu7o7TN"/>
+<div class="absolute bottom-0 left-0 p-10 z-20">
+<h3 class="text-white text-2xl font-bold mb-2">Handcrafted Soft Cakes</h3>
+<p class="text-white/70 text-sm max-w-xs mb-6">Ultra-light sponges infused with seasonal fruits and whipped honey butter.</p>
+<button class="text-primary text-xs font-black uppercase tracking-widest border-b-2 border-primary pb-1">Browse Selection</button>
+</div>
+</div>
+</div>
+</section>
+<section id="menu" class="bg-[#1a170d] rounded-[2rem] p-8 md:p-16 border border-primary/10 relative overflow-hidden">
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-primary/10 blur-[80px] rounded-full"></div>
+<div class="absolute -bottom-10 -left-10 w-40 h-40 bg-primary/5 blur-[80px] rounded-full"></div>
+<div class="text-center mb-16">
+<h2 class="text-white text-4xl font-bold mb-4">Daily Menu</h2>
+<p class="text-white/40 font-light italic">Baked fresh every morning using locally sourced ingredients</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-x-20 gap-y-16">
+<div>
+<div class="flex items-center gap-4 mb-8">
+<h3 class="text-primary text-xl font-black uppercase tracking-[0.1em]">Cakes &amp; Puffs</h3>
+<div class="h-[2px] flex-1 bg-primary/20"></div>
+</div>
+<div class="space-y-6">
+<div class="chalkboard-item flex items-center justify-between group p-3 rounded-xl transition-all cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary/20 shrink-0">
+<img class="w-full h-full object-cover" data-alt="Orange cake" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoLQ_HF61XDKm0JdltdfRol6JRAaHn0T-4cjNU6DQUv_FlsCEpBz5i9qmzp-CuzUfp6VS_TW53y_mzVrA6y4z-k61-S2bcli-hthxcZSthvsH73qk6Su4_93mpc4tXc0wC6UNKKa6rI1oyYeX2cYccRLDsuMrXwYTTBoBLr6XuDVAT6ZraIkyzA609pTIZbk8vhGlVQmJx1-r7U7GGgA2_pomXAICa8-f6lWyLKhgl-u5aCNoK8Z8dsFMbbLQ3Ne9j-JY0YEdSVMAh"/>
+</div>
+<div>
+<h4 class="text-white font-bold text-lg group-hover:text-primary transition-colors">Orange cake</h4>
+<p class="text-white/40 text-sm italic">Premium citrus infusion</p>
+</div>
+</div>
+<div class="text-primary font-bold text-lg whitespace-nowrap">850 Birr</div>
+</div>
+<div class="chalkboard-item flex items-center justify-between group p-3 rounded-xl transition-all cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary/20 shrink-0">
+<img class="w-full h-full object-cover" data-alt="Vanilla cake" src="https://sugarandsparrow.s3.us-west-2.amazonaws.com/flour/wp-content/uploads/2022/02/16214527/Best-Vanilla-Cake-Recipe-6.jpeg"/>
+</div>
+<div>
+<h4 class="text-white font-bold text-lg group-hover:text-primary transition-colors">Vanilla cake</h4>
+<p class="text-white/40 text-sm italic">Madagascan vanilla bean</p>
+</div>
+</div>
+<div class="text-primary font-bold text-lg whitespace-nowrap">800 Birr</div>
+</div>
+<div class="chalkboard-item flex items-center justify-between group p-3 rounded-xl transition-all cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary/20 shrink-0">
+<img class="w-full h-full object-cover" data-alt="Cream puffs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDs94mlTD50D4_aLCRE_9fmOaZgWigux3h0-mWdcWdMVCYrjGsPXnUIwsdK7QkL2_-V2jov9qmvnP6Ko2xX937oPC1NazT-qzz5FQjcs4BweVmoh4AFxdAgdd1c6vt0K55zHZTFfvA_sAI9W2KfunBmPSdNGRZAdUceph89K_3UDmv9Tkhhs3bzSO6CA8K0Sf3FGHhFacWNlrAPGfNlijUIxa4Cu11ZIHtyjrUCBW84fx6UUxuqxcnYEi-Fp2lPZxnPB5seRc0qZXc-"/>
+</div>
+<div>
+<h4 class="text-white font-bold text-lg group-hover:text-primary transition-colors">Creampuffs (15 piece)</h4>
+<p class="text-white/40 text-sm italic">Signature light shells</p>
+</div>
+</div>
+<div class="text-primary font-bold text-lg whitespace-nowrap">700 Birr</div>
+</div>
+</div>
+</div>
+<div>
+<div class="flex items-center gap-4 mb-8">
+<h3 class="text-primary text-xl font-black uppercase tracking-[0.1em]">Loaf Cakes &amp; Cookies</h3>
+<div class="h-[2px] flex-1 bg-primary/20"></div>
+</div>
+<div class="space-y-6">
+<div class="chalkboard-item flex items-center justify-between group p-3 rounded-xl transition-all cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary/20 shrink-0">
+<img class="w-full h-full object-cover" data-alt="Orange loaf" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmiDOvqt4fGkASSAEVF5OZB0dkQmxp5oqWQvJ5gASvdC_V3-yr1c54JxC398_mi6VlYoNmTmcYBHjY0BiTw-cghhn8iWKn2Ip0SQdrLe3Ew4CAoSNVmYpWugrGxtn0Kv3iFcN4aD_imYZOjeg6c8SvPmjLLEKpWXK8eHdhpdkV2yLLVca-rIPFNswSsHtVfRT5s1rJHFmhEij0SvDriPoyjnfeEmB3hNEhX1agq-vjxywmK1_O5hrsN7hKye9RJH7ENZqp83skpdOX"/>
+</div>
+<div>
+<h4 class="text-white font-bold text-lg group-hover:text-primary transition-colors">Orange loaf</h4>
+<p class="text-white/40 text-sm italic">Zesty honey drizzle</p>
+</div>
+</div>
+<div class="text-primary font-bold text-lg whitespace-nowrap">500 Birr</div>
+</div>
+<div class="chalkboard-item flex items-center justify-between group p-3 rounded-xl transition-all cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary/20 shrink-0">
+<img class="w-full h-full object-cover" data-alt="Banana loaf" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe3nr3nvdA8h7mpcSyewY4yqPzKz5MN8c2eKUkvDcePCxCZ5ZisU3ugWh5EcOQToCuiL6C96dCSuQtrvflY7_7f5I6wa5ftPbX2H0WST3teAAICFzNmo13padVmgfTG7_cNgYiK4om6q8E01CeVBIIQ5s_XDWSfG-T07U1jBmQwrwirGhLZAxu7qyH2RW08Uyqp0S1GrtrWkXIs66lWYyU-6dCCe42yT2DWohmjIrlTQcox_P-EXACcKuHeqZD5OgM5si_CDu7o7TN"/>
+</div>
+<div>
+<h4 class="text-white font-bold text-lg group-hover:text-primary transition-colors">Banana loaf</h4>
+<p class="text-white/40 text-sm italic">Caramelized banana</p>
+</div>
+</div>
+<div class="text-primary font-bold text-lg whitespace-nowrap">500 Birr</div>
+</div>
+<div class="chalkboard-item flex items-center justify-between group p-3 rounded-xl transition-all cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary/20 shrink-0">
+<img class="w-full h-full object-cover" data-alt="Butter cookies" src="https://kirbiecravings.com/wp-content/uploads/2022/12/3-ingredient-butter-cookies-2.jpg"/>
+</div>
+<div>
+<h4 class="text-white font-bold text-lg group-hover:text-primary transition-colors">Butter cookies (1kg)</h4>
+<p class="text-white/40 text-sm italic">Melt-in-your-mouth</p>
+</div>
+</div>
+<div class="text-primary font-bold text-lg whitespace-nowrap">950 Birr</div>
+</div>
+<div class="chalkboard-item flex items-center justify-between group p-3 rounded-xl transition-all cursor-pointer">
+<div class="flex items-center gap-5">
+<div class="w-14 h-14 rounded-full overflow-hidden border-2 border-primary/20 shrink-0">
+<img class="w-full h-full object-cover" data-alt="Zebra print cookies" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDH5eyggM7myTYjqPDlWABBqUQQOOVvoMUs_rREKjNrW1vWn1RGyumHnKgZ11paq-ykz2Q46wgL22r3gab_7mLf7-PRGzGr_JjXdeA6VBU30StiAGHpB5eF-_dZXChEtD0h5D4L7t4gwJG7Z_0LRlsQtivY9uKvb0SV2vcwzY2XdDUPNCHlz4-ZjAWEs5Nsve3W8rJbrpXBsetoh6suXiHtaVNf_ltVMzpDvGBbl0vHdXVZRkig9q1sgLyUProtM-ahc64zkPNNcV7"/>
+</div>
+<div>
+<h4 class="text-white font-bold text-lg group-hover:text-primary transition-colors">Butter cookies with zebra print (1kg)</h4>
+<p class="text-white/40 text-sm italic">Cocoa &amp; vanilla swirl</p>
+</div>
+</div>
+<div class="text-primary font-bold text-lg whitespace-nowrap">900 Birr</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-20">
+<div class="flex items-center gap-4 mb-8">
+<h3 class="text-primary text-xl font-black uppercase tracking-[0.1em]">Extras</h3>
+<div class="h-[2px] flex-1 bg-primary/20"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="chalkboard-item flex items-center justify-between group p-4 border border-white/5 rounded-2xl transition-all cursor-pointer">
+<div>
+<h4 class="text-white font-bold group-hover:text-primary transition-colors">Chocolate shred</h4>
+</div>
+<div class="text-primary font-bold">50 Birr</div>
+</div>
+<div class="chalkboard-item flex items-center justify-between group p-4 border border-white/5 rounded-2xl transition-all cursor-pointer">
+<div>
+<h4 class="text-white font-bold group-hover:text-primary transition-colors">Strawberry</h4>
+</div>
+<div class="text-primary font-bold">100 Birr</div>
+</div>
+<div class="chalkboard-item flex items-center justify-between group p-4 border border-white/5 rounded-2xl transition-all cursor-pointer">
+<div>
+<h4 class="text-white font-bold group-hover:text-primary transition-colors">Chocolate chip</h4>
+</div>
+<div class="text-primary font-bold">100 Birr</div>
+</div>
+<div class="chalkboard-item flex items-center justify-between group p-4 border border-white/5 rounded-2xl transition-all cursor-pointer">
+<div>
+<h4 class="text-white font-bold group-hover:text-primary transition-colors">Marble</h4>
+</div>
+<div class="text-primary font-bold">50 Birr</div>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-10 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-6">
+<p class="text-white/30 text-sm">* Please inform us of any allergies before ordering</p>
+<button class="flex items-center gap-2 bg-primary/10 border border-primary/20 text-primary px-8 py-3 rounded-full hover:bg-primary hover:text-background-dark transition-all">
+<span class="material-symbols-outlined text-sm">download</span>
+<span class="text-sm font-bold uppercase tracking-widest">Full Menu PDF</span>
+</button>
+</div>
+</section>
+</main>
+<footer id="about" class="bg-black/40 border-t border-white/5 py-16">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="col-span-1 md:col-span-2">
+<div class="flex items-center gap-3 text-primary mb-6">
+<div class="size-6">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-white text-xl font-black uppercase">bees treats</h2>
+</div>
+<p class="text-white/50 max-w-sm mb-6">
+                            Crafting small batches of happiness with local honey and premium ingredients.
+                    </p>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-primary hover:border-primary transition-all cursor-pointer">
+<span class="material-symbols-outlined text-lg">public</span>
+</div>
+<div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-primary hover:border-primary transition-all cursor-pointer">
+<span class="material-symbols-outlined text-lg">camera</span>
+</div>
+<div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-white/60 hover:text-primary hover:border-primary transition-all cursor-pointer">
+<span class="material-symbols-outlined text-lg">mail</span>
+</div>
+</div>
+</div>
+<div>
+<h4 class="text-gray-900 dark:text-white font-bold mb-4">Quick Links</h4>
+<ul class="space-y-2 text-sm text-gray-500 dark:text-[#cbc190]">
+<li><a class="hover:text-primary transition-colors" href="#">Menu</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Order Online</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Catering</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Locations</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-white font-bold mb-6">Contact Us</h5>
+<p class="text-sm text-gray-500 dark:text-[#cbc190] leading-relaxed">
+                            Adama<br/>
+                            +251922281330<br/>
+                            Sun-Sun: 8am - 6pm
+                        </p>
+</div>
+</div>
+<div class="pt-8 border-t border-white/5 text-center text-white/30 text-xs tracking-widest uppercase">
+                © 2024 BEES TREATS. Crafted for the Sweetest Moments.
+            </div>
+</div>
+</footer>
+</div>
+<!-- Coming Soon Modal -->
+<div id="comingSoonModal" class="fixed inset-0 bg-black/70 hidden items-center justify-center z-[999]">
+  <div class="bg-background-light dark:bg-background-dark rounded-2xl p-8 max-w-sm text-center border border-primary/20">
+    <h3 class="text-2xl font-black text-primary mb-4">Coming Soon 🚀</h3>
+    <p class="text-white/60 mb-6">
+      Online ordering is currently under development.
+      Please check back soon!
+    </p>
+    <button
+      onclick="closeComingSoon()"
+      class="px-6 py-3 rounded-full bg-primary text-background-dark font-bold uppercase tracking-widest hover:bg-white transition-all">
+      Close
+    </button>
+  </div>
+</div>
+
+<script>
+  function openComingSoon() {
+    document.getElementById("comingSoonModal").classList.remove("hidden");
+    document.getElementById("comingSoonModal").classList.add("flex");
+  }
+
+  function closeComingSoon() {
+    document.getElementById("comingSoonModal").classList.add("hidden");
+    document.getElementById("comingSoonModal").classList.remove("flex");
+  }
+</script>
+
+</body></html>
